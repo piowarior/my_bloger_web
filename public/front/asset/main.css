@@ -1,0 +1,634 @@
+@import url(font/font.css);
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: white;
+}
+
+.bagian{
+    padding: 0px 98px;
+}
+
+.kepala{
+    width: 100%;
+    padding-top: 40px;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    
+}
+
+.kepala ul{
+    display: flex;
+    gap: 200px;
+    list-style: none;
+}
+
+.kepala ul li a{
+    text-decoration: none;
+    font-family: 'Myriad Pro';
+    letter-spacing: 0.30em;
+    font-weight: 400;
+    color: white;
+}
+
+.kepala ul li a:hover{
+    position: relative;
+    top: -5px;
+    color: rgba(0, 0, 0, 0.9);
+    transition: all 1s;
+}
+
+.utama{
+    /* width: 100vw; */
+    height: 800px;  
+    background: url(/front/asset/gambar/latar\ belakang\ buku.png);
+    background-size: cover;
+    border-radius: 0px 0px 40px 40px;
+    display: grid;
+    align-items: center;
+}
+
+.utama h1{
+    width: 855px;
+    font-size: 100px;
+    font-weight: 500;
+    margin-top: 0px;
+    margin-left: 100px;
+    color: white;
+    font-family: 'Myriad Pro';
+
+}
+
+.utama svg{
+    margin-top: -250px;
+    margin-left: 100px;
+}
+
+.utama span{
+    margin-top: -450px;
+    width: 590px;
+    font-family: 'Myriad Pro';
+    color: white;
+    margin-left: 98px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.berkarya{
+    margin-top: 50px;
+    /* background-color: red; */
+    height: 1700px;
+    display: flex;
+    flex-direction: column;
+}
+
+.berkarya span{
+    color: black;
+    font-family: 'Myriad Pro';
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.berkarya svg{
+    margin-top: 20px;
+}
+
+.berkarya-utama{
+    margin-top: 40px;
+    flex: 1;
+    background: url(../asset/gambar/background-berkarya-section.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    /* overflow: hidden; */
+}
+
+.wadah-box1{
+    margin-top: 30px;
+    /* background-color: red; */
+    width: 1625px;
+    height: 100%;
+    
+    /* flex: 1; */
+}
+
+.wadah-box1 svg{
+    margin-bottom: 30px;
+}
+
+.wadah-box1 ul{
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0px;
+    gap: 122.5px;
+}
+
+.berkarya-box{
+    width: 460px;
+    height: 652px;
+    /* background-color: antiquewhite; */
+    border-radius: 30px;
+    
+}
+
+
+.wadah-box1 ul li:nth-child(1){
+    background: url(../asset/gambar/gambar-mobil.png);
+    background-size: cover;
+}
+
+.wadah-box1 ul li:nth-child(2){
+    background: url(../asset/gambar/gambar-pink-style.png);
+    background-size: cover;
+}
+
+.wadah-box1 ul li:nth-child(3){
+    background: url(../asset/gambar/gambar-live-style.png);
+    background-size: cover;
+}
+
+.wadah-box1 ul li:nth-child(4){
+    background: url(../asset/gambar/gambar-motivation-tone.png);
+    background-size: cover;
+}
+
+.wadah-box1 ul li:nth-child(5){
+    background: url(../asset/gambar/gambar-clean-minimalist.png);
+    background-size: cover;
+}
+
+
+.box-phase1{
+    width: 460px;
+    height: 60px;
+    border-radius: 30px 30px 0px 0px;
+    background-color: #F0E4E4;
+    outline: 1px solid black;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box-phase1 svg{
+    margin: 0px 30px;
+}
+
+.box-phase2{
+    width: 460px;
+    height: 492px;
+    /* background-color: green; */
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    
+}
+
+.box-phase2 h4{
+    font-family: 'Humane';
+    font-size: 50px;
+    color: #FFFFFF;
+    font-weight: bold;
+    margin-left: 30px;
+}
+
+.box-phase2 span{
+    font-family: 'Humane';
+    font-size: 40px;
+    color: #FFFFFF;
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    margin-right: 15px;
+}
+
+.box-phase3{
+    width: 460px;
+    height: 100px;
+    background-color: #F0E4E4;
+    border-radius: 0px 0px 30px 30px;
+    outline: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+
+.box-phase3-kiri {
+    display: flex;
+    align-items: center;
+    /* background-color: red; */
+    padding-left: 15px;
+}
+
+.box-phase3-kiri img{
+    width: 50px;
+}
+
+.box-phase3-kanan{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.box-phase3-kanan h4 {
+    margin-right: 30px;
+    font-family: 'Myriad Pro';
+}
+
+.box-phase3-kanan svg{
+    margin-top: -1px;
+    font-size: 15px;
+}
+
+.garis-pembatas-berkarya{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+
+.postingan{
+    width: 100vw;
+    max-width: 100%;
+    height: 2400px;
+    margin-top: 30px;
+    background: url(./gambar/background-post.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    /* align-items: center; */
+}
+
+.title-postingan{
+    height: 120px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    /* align-items: center; */
+}
+
+.title-postingan span{
+    font-family: 'Myriad Pro';
+    font-size: 50px;
+    font-weight: 400;
+    letter-spacing: 0.05px;
+}
+
+.svg-title-postingan{
+    margin-top: 10px;
+}
+
+.container-post{
+    flex: 1;
+    /* background-color: forestgreen; */
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-post-utama{
+    margin-top: 50px;
+    width: 1640px;
+    height: 1762px;
+    /* background-color: #D9D9D9; */
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+    overflow: auto;
+}
+
+.container-post-utama ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 70px;
+}
+
+.container-post-utama ul li{
+    box-shadow: 10px 5px 15px rgba(0,0,0,0.3);
+    
+}
+
+
+
+.container-post-utama ul li:hover{
+    margin-top: -5px;    
+    .postingan-utama:hover{
+        margin-top: -5px;
+    }
+}
+
+
+
+.postingan-utama{
+    width: 650px;
+    height: 800px;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,10),   /* bagian BAWAH (gelap) */
+        rgba(0,0,0,0.6),   /* bagian tengah semi transparan */
+        rgba(0,0,0,0.0)    /* bagian atas transparan */
+    );
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+}
+
+.postingan-utama h1{
+    font-family: 'Humane';
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    /* margin-top: 23px; */
+    height: 110px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    /* align-items: center; */
+    margin-left: 35px;
+    color: #FFFFFF;
+}
+
+.judul-post{
+    flex: 1;
+    /* background-color: green; */
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    align-items: end;
+    text-align: right;
+    margin-right: 10px;
+}
+
+.judul-post h2{
+    font-size: 50px;
+    font-family: 'Humane';
+    font-weight: bold;
+    letter-spacing: 0.03em;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.judul-post h4{
+    font-size: 15px;
+    font-family: 'Myriad Pro';
+    font-weight: 100;
+    letter-spacing: 0.05em;
+    color: #FFFFFF;
+    margin-bottom: 62px;
+}
+
+.postingan-utama h3{
+    margin: 35px 0px 20px 35px;
+    font-family: 'Humane';
+    font-size: 30px;
+    letter-spacing: 0.05em;
+    font-weight: 300;
+    color: #FFFFFF;
+}
+
+/* .container-post-utama ul li:hover,
+.postingan-utama:hover{
+    padding: 3px;
+} */
+
+/* ----------------------- CREATE POST BAGIAN ------------------------------ */
+
+.create-post{
+    width: 100vw;
+    max-width: 100%;
+    height: 504px;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.create-post-kiri{
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+.create-post-kiri h2{
+    font-size: 40px;
+    font-family: 'Humane';
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+.create-post-kiri p{
+    width: 400px;
+    font-family: 'Myriad Pro';
+    font-size: 20px;
+    font-weight: 300;
+    text-align: center;
+    margin-top: -30px;
+}
+
+.create-post-kiri button{
+    width: 250px ;
+    height: 90px;
+    border-radius: 10px;
+    background-color: #F0E4E4;
+    border: none;
+}
+
+.create-post-kiri button:hover{
+    margin-top: -5px;
+    /* color: #838383; */
+    a{
+    color: #838383;;
+    }
+}
+
+
+
+.create-post-kiri button a{
+    font-family: 'Myriad Pro';
+    letter-spacing: -0.05em;
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+
+.create-post-kanan{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.daily{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    /* background-color: green; */
+    gap: 50px;
+}
+
+.daily h1{
+    font-family: 'Humane';
+    font-size: 100px;
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    margin-bottom: 25px;
+}
+
+.daily p{
+    width: 1090px;
+    font-family: 'Myriad Pro';
+    font-size: 20px;
+    font-weight: 300;
+    color: black;
+    letter-spacing: 0.03em;
+    text-align: center;
+}
+
+footer{
+    width: 100vw;
+    max-width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    background: url(../asset/gambar/Background-footer.png);
+    background-position: center;
+    background-size: cover;
+}
+
+
+
+.footer-main{
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.footer-kiri{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-kiri h1{
+    font-family: 'Humane';
+    font-size: 70px;
+    font-weight: bold;
+    color: #FFFFFF;
+    letter-spacing: 0.05em;
+}
+
+.footer-kiri p{
+    width: 500px;
+    font-family: 'Myriad Pro';
+    font-size: 20px;
+    font-weight: 300;
+    color: #FFFFFF;
+}
+
+.footer-kiri ul{
+    display: flex;
+    list-style: none;
+    gap: 16px;  
+
+}
+
+.footer-kiri ul li{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+}
+
+.footer-kiri ul li a{
+    outline: none;
+    border: none;
+}
+
+.footer-kiri ul li a img{
+    width: 40px;
+    filter: brightness(0%);
+}
+
+.footer-kanan{
+    vertical-align: baseline;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 140px;
+    gap: 108px;
+    
+}
+
+.footer-kanan .blog, .connect, .resource{
+    height: 200px;
+    /* background-color: red; */
+    /* margin-top: 30px; */
+}
+
+.footer-kanan h3{
+    font-family: 'Humane';
+    font-size: 50px;
+    font-weight: 500;
+    color: #FFFFFF;
+    letter-spacing: 0.10em;
+    margin-bottom: 30px;
+}
+
+.footer-kanan ul li{
+    font-family: 'Myriad Pro';
+    font-size: 15px;
+    font-weight: 200;
+    color: #FFFFFF;
+    letter-spacing: 0.10em;
+    margin: 5px 0px;
+}
+
+
+.footer-kanan ul {
+    list-style: none;
+
+}
+
+
+.copyright{
+    display: flex;
+    justify-content: center;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.copyright h4{
+    font-family: 'MyriadPro SemiCondensed';
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 12px;
+    margin-top: 10px;
+}       
